@@ -1,9 +1,4 @@
 # NuSA Releases
-
-Official release APKs for **NuSA Multiplayer** (Android SA-MP client, package `com.nullwave.nusa`).
-
-Source code lives in the private `Ontel03/NuSA` repository — this repo only publishes installable releases that the in-app updater checks.
-
 ## Install
 
 1. Download the latest `NuSA-<version>.apk` asset from the newest release.
